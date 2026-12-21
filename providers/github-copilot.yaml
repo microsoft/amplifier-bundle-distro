@@ -7,4 +7,4 @@ providers:
   - module: provider-github-copilot
     source: git+https://github.com/microsoft/amplifier-module-provider-github-copilot@main
     config:
-      default_model: claude-sonnet-4.6
+      default_model: claude-sonnet-5.5
